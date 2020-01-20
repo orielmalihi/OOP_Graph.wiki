@@ -15,6 +15,6 @@
 
 
 ![random graph](https://user-images.githubusercontent.com/57680696/71550569-5efc8800-2a06-11ea-8db6-ae2f955b2688.png)
-* Custum graph:
+* Custom graph:
 
-![custum graph](https://user-images.githubusercontent.com/57680696/71550572-75a2df00-2a06-11ea-98ac-106e5d80bc71.png)
+![custom graph](https://user-images.githubusercontent.com/57680696/71550572-75a2df00-2a06-11ea-98ac-106e5d80bc71.png)
